@@ -37,7 +37,7 @@ except ImportError:
 # 1) Get a free key at https://console.groq.com/keys
 # 2) Replace XXXXXXXX with your key, inside the quotes.
 #    Leave it as XXXXXXXX and the program still runs, just without AI advice.
-API_KEY = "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"
+API_KEY = "XXXXXXXXXXXXXXXXXXX"
 
 BASE_URL = "https://api.groq.com/openai/v1"
 AI_MODEL = "openai/gpt-oss-20b"
